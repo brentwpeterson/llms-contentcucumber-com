@@ -1,0 +1,113 @@
+{
+    "seo": {
+        "title": "Content and Media Services for PR Firms | Content Cucumber",
+        "meta_description": "Content Cucumber works with PR firms on podcast interviews, conference interviews, ghostwritten bylines and white-label content for their clients.",
+        "og_description": "Podcast interviews on Talk Commerce, conference interviews, ghostwritten bylines and white-label content for the clients of PR firms.",
+        "og_type": "website",
+        "twitter_card": "summary_large_image"
+    },
+    "form": {
+        "header": "Talk to us about your clients",
+        "subtitle": "Tell us about your firm and the clients you have in mind, and we will book a call with you.",
+        "trust_text": "HubSpot Solutions Partner.",
+        "portal_id": "39487190",
+        "form_id": "98689e3c-22c7-4d44-b74c-da1337d8d1e7",
+        "region": "na1",
+        "campaign_code": "pr-agencies"
+    },
+    "thankyou": {
+        "title": "Thanks for reaching out.",
+        "text": "We will be in touch by email to book a call about your clients."
+    },
+    "sections": [
+        {
+            "type": "hero",
+            "data": {
+                "eyebrow": "For PR Firms",
+                "title": "Content and media<br><em>for your PR clients</em>",
+                "paragraphs": [
+                    "Content Cucumber works with PR firms on podcast interviews for their clients on Talk Commerce, interviews at commerce conferences, bylined articles written in the client's voice, and white-label content the firm delivers under its own name.",
+                    "Talk Commerce is the commerce podcast hosted by Brent Peterson, Content Cucumber's CEO, with more than 450 episodes published. Content Cucumber's writers turn interviews into articles, case studies and social posts."
+                ]
+            }
+        },
+        {
+            "type": "content-list",
+            "data": {
+                "no_numbers": true,
+                "title": "Four ways to work with us",
+                "subtitle": "Pick one service for a client or combine several, since each service has its own page with the full details.",
+                "items": [
+                    {
+                        "title": "Talk Commerce guest spots",
+                        "text": "Your client sits down with Brent Peterson for a 20 to 30 minute conversation on Talk Commerce. A Sponsored Episode comes with the video, a run of LinkedIn posts, a YouTube video, a supporting article and a newsletter feature, while clients who would rather wait can apply to be a guest for free. <a href=\"https://talk-commerce.com/lets-talk/\">See the guest options</a>"
+                    },
+                    {
+                        "title": "Conference interviews",
+                        "text": "When a client exhibits at a commerce conference, Talk Commerce records interviews at the booth and Content Cucumber's writers turn them into articles, case studies and social posts. Packages run from a Deep Dive interview to a full content package. <a href=\"/conference-coverage/media-outreach/\">See the conference packages</a>"
+                    },
+                    {
+                        "title": "Ghostwritten bylines",
+                        "text": "We interview your client and write bylined articles, LinkedIn posts and newsletters in their voice. The ideas and the positions stay your client's, since your client approves the final text before anything publishes. <a href=\"/ghostwriting-services/\">How our ghostwriting works</a>"
+                    },
+                    {
+                        "title": "White-label content",
+                        "text": "Blog posts, landing pages, case studies and SEO content written by Content Cucumber's writers and delivered to your firm. Your client sees your brand on the work. <a href=\"/agency-white-label/\">See white-label services</a>"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "how-it-works",
+            "data": {
+                "title": "How working with us goes",
+                "subtitle": "We produce the work and deliver it to your firm, which stays your client's point of contact.",
+                "steps": [
+                    {
+                        "title": "Tell us about your clients",
+                        "text": "Fill out the form with your firm and the clients you have in mind, and we will book a call with you."
+                    },
+                    {
+                        "title": "We start with a conversation",
+                        "text": "Podcast and conference work starts with a recorded interview, and ghostwriting starts with an interview with your client."
+                    },
+                    {
+                        "title": "The work comes to your firm",
+                        "text": "Finished content is delivered to your agency, where white-label work goes out to your client under your brand."
+                    }
+                ]
+            }
+        },
+        {
+            "type": "faq",
+            "data": {
+                "title": "Questions from PR firms",
+                "items": [
+                    {
+                        "question": "Is the work white-labeled?",
+                        "answer": "Conference interview content and white-label content are delivered to your agency, and you deliver them to your client under your brand. A Talk Commerce episode is published on Talk Commerce with your client as the guest."
+                    },
+                    {
+                        "question": "Can we book several clients at once?",
+                        "answer": "Yes. Agencies book several clients at the same conference, up to the 8 interview slots we hold per event, and each client can use a different service."
+                    },
+                    {
+                        "question": "How is billing handled?",
+                        "answer": "Conference packages are billed to your agency with no contracts and no minimums. A Talk Commerce Sponsored Episode is paid per episode, with no contract."
+                    },
+                    {
+                        "question": "Who is behind Talk Commerce?",
+                        "answer": "Talk Commerce is the commerce podcast hosted by Brent Peterson, Content Cucumber's CEO, with more than 450 episodes published."
+                    }
+                ]
+            }
+        },
+        {
+            "type": "bottom-cta",
+            "data": {
+                "title": "Tell us about your clients.",
+                "text": "Fill out the form, and we will book a call to talk through what your clients need from the podcast, a conference or their bylines."
+            }
+        }
+    ]
+}

@@ -3,8 +3,8 @@
         "title": "Entrevistas en conferencias de ecommerce - Content Cucumber",
         "og_type": "website",
         "twitter_card": "summary_large_image",
-        "meta_description": "Agenda una entrevista profesional de podcast en tu próxima conferencia de ecommerce. Spotlight gratuito de 3 minutos, Deep Dive por $100 o paquete completo de contenido. Talk Commerce graba, Content Cucumber escribe.",
-        "og_description": "Talk Commerce te entrevista en cámara en la conferencia. Content Cucumber lo convierte en artículos de blog, clips para redes y casos de estudio. Paquetes gratuitos, de $100 o personalizados.",
+        "meta_description": "Agenda una entrevista profesional de podcast en tu próxima conferencia de ecommerce, como Deep Dive o paquete completo de contenido. Talk Commerce graba, Content Cucumber escribe.",
+        "og_description": "Talk Commerce te entrevista en cámara en la conferencia. Content Cucumber lo convierte en artículos de blog, clips para redes y casos de estudio.",
         "og_image": ""
     },
     "form": {
@@ -38,46 +38,19 @@
                 "subtitle": "Cada paquete incluye una entrevista profesional en cámara en tu stand. Nosotros llevamos el equipo y guiamos la conversación. Los niveles superiores agregan contenido escrito por el equipo de Content Cucumber.",
                 "items": [
                     {
-                        "name": "Spotlight",
-                        "badge": "Gratis",
-                        "target": "Una entrevista rápida y profesional que presenta tu marca ante la audiencia del podcast Talk Commerce.",
-                        "price": "Gratis",
-                        "form_modal": {
-                            "heading": "Agenda tu entrevista gratuita",
-                            "subtitle": "Cuéntanos a qué evento asistirás y confirmaremos tu espacio.",
-                            "button_text": "Agendar entrevista gratuita",
-                            "portal_id": "39487190",
-                            "form_id": "c558d377-b3be-4091-87ff-da48f320145c",
-                            "region": "na1"
-                        },
-                        "outcomes": [
-                            "Entrevista guiada de 3 minutos en tu stand",
-                            "Cámara y audio profesional",
-                            "Publicada en el podcast Talk Commerce",
-                            "Clip de video para compartir en tus canales"
-                        ]
-                    },
-                    {
                         "name": "Deep Dive",
                         "badge": "Más popular",
                         "featured": true,
                         "target": "Una conversación a fondo. Cuenta tu historia, explica tu producto y comparte tu visión sobre la industria.",
-                        "price": "$100",
-                        "form_modal": {
-                            "heading": "Agenda tu entrevista Deep Dive",
-                            "subtitle": "Entrevista a profundidad de 15 minutos. $100 por sesión.",
-                            "button_text": "Agendar ahora - $100",
-                            "portal_id": "39487190",
-                            "form_id": "017441c7-e122-4015-b72c-6efadbebf35e",
-                            "region": "na1"
-                        },
                         "outcomes": [
                             "Entrevista a profundidad de 15 minutos",
                             "Publicada como episodio completo de podcast",
                             "Múltiples clips editados para redes sociales",
                             "Material B-roll de tu stand incluido",
                             "Material en bruto entregado a tu equipo"
-                        ]
+                        ],
+                        "cta_event_page": true,
+                        "cta_label": "Ver fechas y precio"
                     },
                     {
                         "name": "Paquete completo de contenido",
@@ -111,7 +84,7 @@
                 "steps": [
                     {
                         "title": "Elige tu paquete",
-                        "text": "Elige Spotlight (gratis), Deep Dive ($100) o Paquete completo de contenido (personalizado). Llena el formulario y confirmamos tu espacio."
+                        "text": "Elige Deep Dive o Paquete completo de contenido. La página de cada evento tiene el precio y el botón para reservar."
                     },
                     {
                         "title": "Llegamos a tu stand",

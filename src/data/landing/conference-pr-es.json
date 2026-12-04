@@ -43,47 +43,19 @@
                 "subtitle": "Cada paquete incluye una entrevista profesional en cámara en la conferencia. Los niveles superiores agregan contenido escrito por el equipo de Content Cucumber. Marca blanca en todos los niveles.",
                 "items": [
                     {
-                        "name": "Spotlight",
-                        "badge": "Gratis",
-                        "target": "Una entrevista rápida y profesional que coloca a su cliente en el podcast Talk Commerce. Usted entrega los clips a su cliente.",
-                        "price": "Gratis",
-                        "form_modal": {
-                            "heading": "Agende una entrevista gratuita para su cliente",
-                            "subtitle": "Cuéntenos el evento y el cliente. Confirmamos el espacio.",
-                            "button_text": "Agendar entrevista gratuita",
-                            "portal_id": "39487190",
-                            "form_id": "c558d377-b3be-4091-87ff-da48f320145c",
-                            "region": "na1"
-                        },
-                        "outcomes": [
-                            "Entrevista guiada de 3 minutos en su stand",
-                            "Cámara y audio profesional",
-                            "Publicada en el podcast Talk Commerce",
-                            "Clip de video para compartir en los canales de su cliente",
-                            "Entrega en marca blanca disponible"
-                        ]
-                    },
-                    {
                         "name": "Deep Dive",
                         "badge": "Más popular",
                         "featured": true,
                         "target": "Una conversación a fondo que su cliente puede usar en todos sus canales. Usted recibe el material, ellos obtienen la exposición.",
-                        "price": "$100",
-                        "form_modal": {
-                            "heading": "Agende un Deep Dive para su cliente",
-                            "subtitle": "Entrevista a profundidad de 15 minutos. $100 por sesión.",
-                            "button_text": "Agendar ahora - $100",
-                            "portal_id": "39487190",
-                            "form_id": "017441c7-e122-4015-b72c-6efadbebf35e",
-                            "region": "na1"
-                        },
                         "outcomes": [
                             "Entrevista a profundidad de 15 minutos",
                             "Episodio completo de podcast publicado",
                             "Múltiples clips editados para redes sociales",
                             "Material B-roll de su stand",
                             "Material en bruto entregado a su agencia"
-                        ]
+                        ],
+                        "cta_event_page": true,
+                        "cta_label": "Ver fechas y precio"
                     },
                     {
                         "name": "Paquete completo de contenido",
@@ -117,7 +89,7 @@
                 "steps": [
                     {
                         "title": "Elija paquetes para sus clientes",
-                        "text": "Elija Spotlight (gratis), Deep Dive ($100) o Paquete completo de contenido (personalizado) para cada cliente que asista a la conferencia. Complete el formulario y confirmamos los espacios."
+                        "text": "Elija Deep Dive o Paquete completo de contenido para cada cliente que asista a la conferencia. La página de cada evento tiene el precio y el botón para reservar."
                     },
                     {
                         "title": "Llegamos a su stand",
@@ -145,7 +117,7 @@
                     },
                     {
                         "question": "¿Cómo funciona la facturación para agencias?",
-                        "answer": "Las entrevistas Spotlight son gratuitas. El Deep Dive cuesta $100 por entrevista, facturado a su agencia. Los paquetes completos de contenido se cotizan según el alcance. Sin contratos, sin mínimos, sin cargos recurrentes."
+                        "answer": "Cada evento tiene su propio precio para el Deep Dive, publicado en su página y facturado a su agencia. Los paquetes completos de contenido se cotizan según el alcance. Sin contratos, sin mínimos, sin cargos recurrentes."
                     },
                     {
                         "question": "¿Cuál es el tiempo de entrega?",

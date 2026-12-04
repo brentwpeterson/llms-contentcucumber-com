@@ -1,0 +1,171 @@
+{
+    "show_logo": true,
+    "links_new_window": true,
+    "seo": {
+        "title": "3 Months of Marketing... DONE!",
+        "meta_description": "Get 50% off our $1,000 Content Flywheel plan, with weekly AEO and Google Search Console audits.",
+        "noindex": true,
+        "nofollow": true
+    },
+    "form": {
+        "bottom_only": true
+    },
+    "sections": [
+        {
+            "type": "hero",
+            "data": {
+                "bg_image": "cyber-monday-assets/finn-cyber-offer-hero-v1.webp",
+                "eyebrow": "Unbelievably Super Great Cyber Offer!",
+                "title": "<span style=\"display:block;font-size:2em;line-height:1.05;\">Content Flywheel</span>3 Months of Marketing... DONE!",
+                "paragraphs": [
+                    "Get 50% off our $1,000 Content Flywheel plan, with weekly AEO and Google Search Console audits."
+                ],
+                "cta_button": {
+                    "text": "Start for $500 a Month",
+                    "url": "https://get.contentcucumber.com/hs/payments/tVZNC7Qzn",
+                    "subtitle": "$500 a month for 3 months, $1,500 total."
+                },
+                "countdown": {
+                    "label": "This is a limited time offer.",
+                    "ends": "2026-12-05T10:00:00Z",
+                    "ended_text": "This offer has ended."
+                }
+            }
+        },
+        {
+            "type": "content-list",
+            "data": {
+                "title": "Every week",
+                "boxed": true,
+                "image": {
+                    "src": "audit-sample-pages/02-score.webp",
+                    "alt": "Search behavior is changing. Does AI know you exist?"
+                },
+                "no_numbers": true,
+                "items": [
+                    {
+                        "title": "Weekly AEO scan and audit with recommendations",
+                        "details": [
+                            "Each week we score your site across the categories in the report you see here, from crawlability, schema and Core Web Vitals to mobile, content depth and AI search readiness.",
+                            "We also check how ChatGPT, Perplexity and Gemini describe your brand. Each finding comes with the specific change to make and the order to make it in."
+                        ]
+                    },
+                    {
+                        "title": "Weekly Google Search Console audit with recommendations",
+                        "details": [
+                            "Each week we pull your Google Search Console data and surface the keyword opportunities sitting on page 2, the queries Google already shows you for.",
+                            "Those findings drive the topics your writer picks, so each article targets a real query. We review them with you and decide what to write, what to fix and what to chase."
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "type": "content-list",
+            "data": {
+                "title": "Your Content Flywheel Includes:",
+                "title_italic": true,
+                "title_scale": 1.2,
+                "single_card": true,
+                "no_numbers": true,
+                "items": [
+                    {
+                        "title": "Monthly video interview"
+                    },
+                    {
+                        "title": "Dedicated writer"
+                    },
+                    {
+                        "title": "AEO/SEO blog articles"
+                    },
+                    {
+                        "title": "Graphic design and slideshows"
+                    },
+                    {
+                        "title": "Captioned video clips"
+                    },
+                    {
+                        "title": "Social media posts"
+                    },
+                    {
+                        "title": "Email newsletters"
+                    },
+                    {
+                        "title": "Monthly progress reports"
+                    },
+                    {
+                        "title": "Custom AI content tools"
+                    },
+                    {
+                        "title": "FREE Content RAG database*"
+                    }
+                ],
+                "footnote": "*Up to 10,000 pages or product SKUs.",
+                "cta_button": {
+                    "text": "Start for $500 a Month",
+                    "url": "https://get.contentcucumber.com/hs/payments/tVZNC7Qzn"
+                }
+            }
+        },
+        {
+            "type": "video-embed",
+            "data": {
+                "heading": "<span style=\"font-size:1.44em;\">Did we mention we now do animations?</span>",
+                "title": "Did we mention we now do animations?",
+                "aspect": "9x16",
+                "video_src": "cyber-monday-assets/no-leash.mp4",
+                "video_poster": "cyber-monday-assets/no-leash-poster.jpg",
+                "video_source": "cc",
+                "video_note": "No Leash v7, trimmed before the Webgility end card",
+                "paragraphs": [
+                    "We're flexible in how you use your monthly content. You can get a fully produced video for the same price.",
+                    "We'll script an animation for you (and even your dog), or record you on video, for any marketing need."
+                ],
+                "max_width": 860,
+                "subheads": [
+                    "We can make professional.",
+                    "We can make cheesy.",
+                    "The key is human creativity."
+                ]
+            }
+        },
+        {
+            "type": "content-list",
+            "data": {
+                "title": "If that wasn't enough you also get all this",
+                "single_card": true,
+                "no_numbers": true,
+                "items": [
+                    {
+                        "title": "Unlimited requests"
+                    },
+                    {
+                        "title": "Unlimited revisions"
+                    },
+                    {
+                        "title": "Topic development"
+                    },
+                    {
+                        "title": "AEO/SEO best practices"
+                    },
+                    {
+                        "title": "Image curation"
+                    },
+                    {
+                        "title": "Blog publishing"
+                    }
+                ]
+            }
+        },
+        {
+            "type": "bottom-cta",
+            "data": {
+                "title": "Get the Cyber Monday Price",
+                "cta_button": {
+                    "text": "Start for $500 a Month",
+                    "url": "https://get.contentcucumber.com/hs/payments/tVZNC7Qzn"
+                }
+            }
+        }
+    ]
+}

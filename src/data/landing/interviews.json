@@ -2,8 +2,8 @@
     "seo": {
         "og_type": "website",
         "twitter_card": "summary_large_image",
-        "meta_description": "Book a podcast interview at your next ecommerce conference. Free 3-minute spotlight, $300 deep dive, or full content package. Talk Commerce records, Content Cucumber writes.",
-        "og_description": "Talk Commerce interviews you on camera at the conference. Content Cucumber turns it into blog articles, social clips, and case studies. Free, $300, or custom packages.",
+        "meta_description": "Book a podcast interview at your next ecommerce conference, as a Deep Dive or a full content package. Talk Commerce records, Content Cucumber writes.",
+        "og_description": "Talk Commerce interviews you on camera at the conference. Content Cucumber turns it into blog articles, social clips, and case studies.",
         "og_image": ""
     },
     "form": {
@@ -43,35 +43,9 @@
                 "title": "Interview Packages",
                 "items": [
                     {
-                        "name": "Spotlight",
-                        "badge": "Free",
-                        "price": "Free",
-                        "form_modal": {
-                            "heading": "Book Your Free Interview",
-                            "button_text": "Book Free Interview",
-                            "portal_id": "39487190",
-                            "form_id": "c558d377-b3be-4091-87ff-da48f320145c",
-                            "region": "na1"
-                        },
-                        "outcomes": [
-                            "3-minute guided interview at your booth",
-                            "Camera and audio",
-                            "Published on the Talk Commerce podcast",
-                            "Shareable video clip for your channels"
-                        ]
-                    },
-                    {
                         "name": "Deep Dive",
                         "badge": "Most Popular",
                         "featured": true,
-                        "price": "$300",
-                        "form_modal": {
-                            "heading": "Book Your Deep Dive Interview",
-                            "button_text": "Book Now - $300",
-                            "portal_id": "39487190",
-                            "form_id": "017441c7-e122-4015-b72c-6efadbebf35e",
-                            "region": "na1"
-                        },
                         "outcomes": [
                             "15-minute in-depth interview",
                             "Published as a full podcast episode",
@@ -80,8 +54,8 @@
                             "B-roll footage of your booth included",
                             "Raw footage delivered to your team"
                         ],
-                        "cta_url": "https://meetings.hubspot.com/isaac-morey/deep-dive-event?uuid=54801004-99fe-4230-83f9-e9b1004d72a2",
-                        "cta_label": "Book Now - $300"
+                        "cta_label": "See Dates and Price",
+                        "cta_event_page": true
                     },
                     {
                         "name": "Full Content Package",
