@@ -38,7 +38,11 @@ while IFS= read -r url; do
   [ "$code" = "200" ] || bad "$url -> HTTP $code"
 
   # Defect markers — fatal anywhere.
-  if printf '%s' "$body" | grep -qE '\[object Object\]|(^|[^a-zA-Z])undefined([^a-zA-Z]|$)|\bNaN\b'; then
+  # Here-strings, not `printf | grep -q`: with pipefail, grep -q exits on the first
+  # match and printf dies of SIGPIPE on bodies over the 64 KB pipe buffer, so the
+  # pipeline reported a found match as a miss (false FAIL on / and
+  # /b2b-commerce-trends/, and a silently missed defect marker on any big page).
+  if grep -qE '\[object Object\]|(^|[^a-zA-Z])undefined([^a-zA-Z]|$)|\bNaN\b' <<<"$body"; then
     bad "$url contains a defect marker ([object Object]/undefined/NaN)"
   fi
 
@@ -51,9 +55,9 @@ while IFS= read -r url; do
     *llms.txt|*llms-full.txt|*robots.txt) ;;  # presence already checked via 200
     *)
       pages=$((pages + 1))
-      printf '%s' "$body" | grep -qi "rel=[\"']canonical[\"'][^>]*$CANON" \
+      grep -qi "rel=[\"']canonical[\"'][^>]*$CANON" <<<"$body" \
         || bad "$url missing canonical -> $CANON"
-      printf '%s' "$body" | grep -qi 'rel=[\"'"'"']alternate[\"'"'"'][^>]*text/markdown' \
+      grep -qi 'rel=[\"'"'"']alternate[\"'"'"'][^>]*text/markdown' <<<"$body" \
         || bad "$url missing .md alternate link"
       ;;
   esac
