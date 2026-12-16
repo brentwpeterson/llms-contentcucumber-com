@@ -1,4 +1,4 @@
-import { pageToMarkdown, researchToMarkdown, glossaryToMarkdown, type PageDoc } from "./json-to-markdown";
+import { pageToMarkdown, researchToMarkdown, glossaryToMarkdown, blogToMarkdown, type PageDoc } from "./json-to-markdown";
 
 // Eagerly import every vendored landing JSON at build time.
 const modules = import.meta.glob("../data/landing/*.json", { eager: true });
@@ -13,9 +13,15 @@ const research = import.meta.glob("../data/research/*.json", { eager: true });
 const glossary = import.meta.glob("../data/glossary/*.json", { eager: true });
 const GLOSSARY_HUB = "aeo-glossary";
 
+// Blog posts, exported from the live site by `sync-landing-data.py --set blog`
+// (one file per post id). Each renders at its own path, e.g. blog/<slug>.
+const blog = import.meta.glob("../data/blog/*.json", { eager: true });
+
 export interface LoadedPage extends PageDoc {
   /** Path segment used by Astro routing. "" === site root. */
   routeSlug: string;
+  /** Blog posts are listed in their own llms.txt section and left out of llms-full.txt. */
+  isBlog?: boolean;
 }
 
 const MIRROR_SITE = "https://llms.contentcucumber.com";
@@ -75,6 +81,14 @@ export function loadPages(): LoadedPage[] {
       index.push(`- [${doc.title}](${MIRROR_SITE}/${GLOSSARY_HUB}/${raw.slug}.md): ${doc.description}`);
     }
     if (terms.length) hub.markdown = hub.markdown.trimEnd() + "\n\n" + index.join("\n") + "\n";
+  }
+  // Blog posts. Noindex posts stay off the mirror, same rule as landing pages.
+  const used = new Set(pages.map((p) => p.routeSlug));
+  for (const mod of Object.values(blog)) {
+    const raw: any = (mod as any).default ?? mod;
+    if (!raw?.path || isNoindex(raw.noindex) || used.has(raw.path)) continue;
+    used.add(raw.path);
+    pages.push({ ...blogToMarkdown(raw), routeSlug: raw.path, isBlog: true });
   }
   pages.sort((a, b) => a.routeSlug.localeCompare(b.routeSlug));
   return pages;

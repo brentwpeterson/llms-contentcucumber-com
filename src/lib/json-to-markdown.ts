@@ -472,3 +472,76 @@ export function glossaryToMarkdown(raw: any, titles: Map<string, string>): PageD
   const markdown = out.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
   return { slug, title, description, canonical, markdown };
 }
+
+/**
+ * A blog post (wp/v2 posts on contentcucumber.com) as Markdown. The source is
+ * the per-post JSON that `sync-landing-data.py --set blog` exports from the
+ * live site into src/data/blog/. The body is editor HTML, so scripts, styles,
+ * embeds and images are dropped before the research converter runs, and h4
+ * becomes ###. The FAQ pairs are the RequestDesk Connector's (aeo-data), the
+ * same pairs the live page shows and puts in its FAQPage schema. Canonical is
+ * the post's own link.
+ */
+const SITE_DEFAULT_DESCRIPTION = "Real humans writing real content.";
+
+export function blogToMarkdown(raw: any): PageDoc {
+  const slug = String(raw.slug || "");
+  const title = htmlToText(raw.title) || slug;
+  const seo = htmlToText(raw.seo_description || "");
+  // A post with no description of its own inherits the site default from
+  // Yoast; the excerpt describes the post better than that.
+  const description =
+    seo && !seo.startsWith(SITE_DEFAULT_DESCRIPTION)
+      ? seo
+      : htmlToText(raw.excerpt || "").replace(/\s*\[(…|&hellip;|\.\.\.)\]\s*$/, "…");
+  const canonical = String(raw.link || `${MAIN_SITE}/blog/${slug}/`);
+
+  const out: string[] = [];
+  out.push(`# ${title}`, "");
+  if (description) out.push(`> ${description}`, "");
+  out.push(`*Source: [${canonical}](${canonical})*`, "");
+  const bits = [
+    raw.author ? `By ${htmlToText(raw.author)}` : "",
+    raw.date_published ? `Published ${raw.date_published}` : "",
+    raw.date_modified && raw.date_modified !== raw.date_published ? `Updated ${raw.date_modified}` : "",
+  ].filter(Boolean);
+  if (bits.length) out.push(`*${bits.join(". ")}*`, "");
+  out.push("---", "");
+  const body = String(raw.content || "")
+    .replace(/<(script|style|noscript|iframe|svg)[^>]*>[\s\S]*?<\/\1>/gi, "")
+    // An escaped < or > in the text would be decoded mid-conversion and then
+    // eaten by the final tag strip, taking everything up to the next > with it
+    // (the Hyva post lost its second half to "&lt;&#8211;"). Park them in
+    // private-use characters and put them back at the end.
+    .replace(/&lt;|&#0*60;|&#x0*3c;/gi, "\uE000")
+    .replace(/&gt;|&#0*62;|&#x0*3e;/gi, "\uE001")
+    .replace(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/gi, "<p><em>$1</em></p>")
+    .replace(/<img[^>]*>/gi, "")
+    .replace(/<h4[^>]*>([\s\S]*?)<\/h4>/gi, "<h3>$1</h3>")
+    // Older posts put their whole body inside a one-cell table. Each cell
+    // becomes paragraphs (a double <br> is a paragraph break), so the text
+    // survives the converter instead of being stripped with the table tags.
+    .replace(/<(td|th)[^>]*>([\s\S]*?)<\/\1>/gi, (_m, _t, t) =>
+      String(t).split(/(?:<br\s*\/?>\s*){2,}/i).map((x) => `<p>${x}</p>`).join(""));
+  // Text the converter leaves outside a <p> keeps its raw entities; decode them.
+  const bodyMd = researchHtmlToMarkdown(body)
+    .split("\n")
+    .map((line) => (/&[a-zA-Z0-9#]+;/.test(line) ? htmlToText(line) : line))
+    .join("\n")
+    .replace(/\uE000/g, "<")
+    .replace(/\uE001/g, ">");
+  out.push(bodyMd, "");
+  if (Array.isArray(raw.faq) && raw.faq.length) {
+    out.push("## Frequently asked questions", "");
+    for (const q of raw.faq) {
+      if (q && q.question) out.push(`### ${htmlToText(q.question)}`, "", htmlToText(q.answer), "");
+    }
+  }
+  const markdown =
+    out
+      .join("\n")
+      .replace(/\]\(\/(?!\/)/g, `](${MAIN_SITE}/`)
+      .replace(/\n{3,}/g, "\n\n")
+      .trim() + "\n";
+  return { slug, title, description, canonical, markdown };
+}

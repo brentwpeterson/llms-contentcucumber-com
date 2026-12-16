@@ -59,11 +59,23 @@ export const GET: APIRoute = () => {
   lines.push("## All Pages");
   lines.push("");
   for (const p of pages) {
-    if (seen.has(p.routeSlug)) continue;
+    if (seen.has(p.routeSlug) || p.isBlog) continue;
     const md = p.routeSlug === "" ? "/index.md" : `/${p.routeSlug}.md`;
     lines.push(`- [${p.title}](${SITE}${md})${p.description ? `: ${p.description}` : ""}`);
   }
   lines.push("");
+
+  // Blog posts get their own section, alphabetical by path so the list stays
+  // stable between syncs.
+  const posts = pages.filter((p) => p.isBlog);
+  if (posts.length) {
+    lines.push("## Blog");
+    lines.push("");
+    for (const p of posts) {
+      lines.push(`- [${p.title}](${SITE}/${p.routeSlug}.md)${p.description ? `: ${p.description}` : ""}`);
+    }
+    lines.push("");
+  }
 
   lines.push("## Contact");
   lines.push("");

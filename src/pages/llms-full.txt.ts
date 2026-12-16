@@ -30,7 +30,10 @@ export const GET: APIRoute = () => {
   );
   out.push("");
 
+  // Blog posts are left out: several hundred posts would make this file too
+  // large to fetch in one go. Each post has its own .md, listed in /llms.txt.
   for (const p of pages) {
+    if (p.isBlog) continue;
     const htmlUrl =
       p.routeSlug === "" ? `${SITE}/` : `${SITE}/${p.routeSlug}/`;
     const mdUrl =
