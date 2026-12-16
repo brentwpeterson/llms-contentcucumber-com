@@ -9,7 +9,7 @@
  "link": "https://contentcucumber.com/blog/why-the-gsc-api-cannot-show-you-what-is-broken/",
  "noindex": false,
  "path": "blog/why-the-gsc-api-cannot-show-you-what-is-broken",
- "seo_description": "Real humans writing real content. Fresh, high-quality content delivered weekly to grow your brand.",
+ "seo_description": "The GSC API cannot show enhancement errors because those reports live in the Search Console web UI. See how to build the monitoring loop yourself.",
  "slug": "why-the-gsc-api-cannot-show-you-what-is-broken",
  "title": "Why the GSC API cannot show you what is broken"
 }
